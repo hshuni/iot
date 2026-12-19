@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.task
+.venv/
+venv/
+node_modules/
+*.pem
+*.key
+.env*
+*.log
+*_backup.py
+*_before*.py
+home_position.json
